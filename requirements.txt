@@ -1,0 +1,11 @@
+# Core dependencies
+anomalib>=1.0.0
+gradio>=6.0.0
+
+# Data processing
+pandas>=1.5.0
+Pillow>=9.0.0
+
+# PyTorch (install separately based on your platform)
+# See: https://pytorch.org/get-started/locally/
+# torch>=2.0.0
